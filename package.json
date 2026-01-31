@@ -1,0 +1,45 @@
+{
+  "name": "@yourorg/taskmaster-cli",
+  "version": "1.0.0",
+  "description": "Taskmaster 英语口语练习应用 - 快速创建和部署工具",
+  "author": "Your Name",
+  "license": "MIT",
+  "bin": {
+    "taskmaster": "./dist/index.js",
+    "taskmaster-init": "./dist/init.js",
+    "taskmaster-deploy": "./dist/deploy.js"
+  },
+  "files": [
+    "dist",
+    "template"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "nextjs",
+    "vercel",
+    "english-learning",
+    "speech",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/taskmaster-cli.git"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "ora": "^5.4.1",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^8.2.5"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.0"
+  }
+}
